@@ -186,6 +186,18 @@ if FRONTEND_DIST.is_dir():
     WHITENOISE_ROOT = FRONTEND_DIST
 
 
+WHITENOISE_MIMETYPES = {".webmanifest": "application/manifest+json"}
+
+
+def WHITENOISE_ADD_HEADERS_FUNCTION(headers, path, url):
+    # A new service worker must be noticed at once; photos change rarely.
+    if url == "/sw.js":
+        headers["Cache-Control"] = "no-cache"
+        headers["Service-Worker-Allowed"] = "/"
+    elif url.startswith("/img/"):
+        headers["Cache-Control"] = "public, max-age=2592000, stale-while-revalidate=86400"
+
+
 def WHITENOISE_IMMUTABLE_FILE_TEST(path, url):
     return url.startswith("/assets/")  # Vite puts a content hash in these names
 
