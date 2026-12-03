@@ -1,15 +1,74 @@
 {
-    "builds": [
+  "buildCommand": "cd frontend && npm ci && npm run build",
+  "outputDirectory": "frontend/dist",
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{frontend,docs,.venv}/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(api|admin|accounts|static|media)/(.*)",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/o/(.*)",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/mcp",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
         {
-            "src": "insurance_bot/wsgi.py",
-            "use": "@vercel/python",
-            "config": { "maxLambdaSize": "15mb", "runtime": "python3.9" }
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
         }
-    ],
-    "routes": [
+      ]
+    },
+    {
+      "source": "/img/(.*)",
+      "headers": [
         {
-            "src": "/(.*)",
-            "dest": "insurance_bot/wsgi.py"
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
         }
-    ]
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        },
+        {
+          "key": "Service-Worker-Allowed",
+          "value": "/"
+        }
+      ]
+    },
+    {
+      "source": "/index.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
 }

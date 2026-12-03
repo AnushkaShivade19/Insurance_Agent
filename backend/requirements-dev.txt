@@ -1,0 +1,6 @@
+# Everything for development and tests, on top of what production runs.
+-r requirements.txt
+
+# Turns M4A or WebM recordings into WAV when a client cannot send WAV itself. The web app records WAV,
+# so production leaves this large library out; the server answers "bad_audio" without it.
+av==19.0.2

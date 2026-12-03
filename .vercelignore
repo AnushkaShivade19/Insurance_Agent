@@ -1,0 +1,20 @@
+# Never upload secrets or local environments.
+.env
+.env.*
+.venv/
+venv/
+**/__pycache__/
+**/node_modules/
+frontend/dist/
+
+# Large or local-only data. The policy PDFs live with the insurers; the knowledge base is in the database.
+backend/data/policies/
+backend/media/
+backend/staticfiles/
+*.sqlite3
+*.log
+
+# Not needed to run the site.
+docs/
+Dockerfile
+.dockerignore

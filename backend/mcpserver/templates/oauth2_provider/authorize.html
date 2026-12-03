@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allow access · BimaSakhi</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4f5f7; color: #121417;
+           font: 16px/1.5 system-ui, "Noto Sans", sans-serif; }
+    main { width: min(92vw, 26rem); background: #fff; border: 1px solid #eaecef; border-radius: 1rem; padding: 1.5rem; }
+    .brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.1rem; }
+    .brand img { width: 2.25rem; height: 2.25rem; border-radius: .6rem; }
+    .brand span { color: #fa7501; }
+    h1 { font-size: 1.35rem; margin: 1.25rem 0 .25rem; }
+    p { color: #6b7178; margin: 0 0 1rem; }
+    ul { list-style: none; padding: 0; margin: 0 0 1.25rem; border: 1px solid #eaecef; border-radius: .75rem; }
+    li { padding: .7rem .9rem; border-top: 1px solid #eaecef; } li:first-child { border-top: 0; }
+    li::before { content: "✓"; color: #00423e; font-weight: 700; margin-right: .5rem; }
+    .row { display: flex; gap: .5rem; }
+    button { flex: 1; min-height: 3rem; border-radius: .75rem; font: inherit; font-weight: 700; cursor: pointer;
+             border: 1px solid #eaecef; background: #fff; color: #00423e; }
+    button.allow { background: #00423e; border-color: #00423e; color: #fff; }
+    .who { font-size: .9rem; margin-top: 1rem; }
+    .error { color: #c62a2f; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="/icon-192.png" alt="">Bima<span>Sakhi</span></div>
+  {% if not error %}
+    <form method="post">
+      {% csrf_token %}
+      {% for field in form %}{% if field.is_hidden %}{{ field }}{% endif %}{% endfor %}
+      <h1>Allow {{ application.name }}?</h1>
+      <p>It wants to use BimaSakhi for you and will be able to:</p>
+      <ul>{% for scope in scopes_descriptions %}<li>{{ scope }}</li>{% endfor %}</ul>
+      {{ form.errors }}{{ form.non_field_errors }}
+      <div class="row">
+        <button type="submit">Cancel</button>
+        <button type="submit" class="allow" name="allow" value="Authorize">Allow</button>
+      </div>
+      <p class="who">Signed in as {{ request.user.get_username }}. You can remove access later from your account.</p>
+    </form>
+  {% else %}
+    <h1 class="error">{{ error.error }}</h1>
+    <p>{{ error.description }}</p>
+  {% endif %}
+</main>
+</body>
+</html>

@@ -1,0 +1,906 @@
+{
+ "government-of-india-pmsby-suraksha-bima-accident-insurance": {
+  "summary": "PMSBY is an accident insurance that pays when a person dies or gets seriously hurt in an accident. It is for people who have a bank or post office account and are between 18 and 70 years old.",
+  "covers": [
+   "Death from accident – ₹2 lakh",
+   "Loss of both eyes or both hands or feet – ₹2 lakh",
+   "Loss of one eye or one hand or foot – ₹1 lakh"
+  ],
+  "not_covered": [
+   "It does not cover illnesses or non‑accident injuries",
+   "No benefit after age 70",
+   "No benefit if account is closed or balance insufficient"
+  ],
+  "who": "Anyone with a bank or post office account, aged 18 to 70, who agrees to auto‑debit the ₹20 annual premium.",
+  "source": "8bf5ddd237bdb3b1"
+ },
+ "lic-group-micro-term-assurance": {
+  "summary": "This is a yearly renewable life insurance for small groups, mainly poor people. It gives money to families if a member dies.",
+  "covers": [
+   "Death benefit to family",
+   "Annual renewal with possible premium changes",
+   "Grace period for payment",
+   "Revival within 3 months if lapsed"
+  ],
+  "not_covered": [
+   "No loan or surrender value",
+   "No benefits for non‑death events",
+   "No claim for suicide within 12 months"
+  ],
+  "who": "People aged 18 to 64 can join in groups of at least 25 members",
+  "source": "f4186da981e49da6"
+ },
+ "bajaj-general-pmfby": {
+  "summary": "The policy protects farmers against crop losses from many natural risks. It pays when crop damage happens during the insured period.",
+  "covers": [
+   "Crop loss from drought, flood, hail, lightning, storms",
+   "Prevented sowing due to lack of rain",
+   "Standing crop damage from pests or fire",
+   "Post‑harvest loss up to two weeks from hail or storm"
+  ],
+  "not_covered": [
+   "No mention of pest damage before planting",
+   "No coverage for loss outside the listed natural events",
+   "No mention of accidental damage by humans"
+  ],
+  "who": "Farmers with crop data on the National Crop Insurance Portal, with or without a bank loan",
+  "source": "546102211fb3a5ab"
+ },
+ "coconut-development-board-coconut-palm-insurance-scheme": {
+  "summary": "Coconut Palm Insurance Scheme protects coconut farmers from loss of palms due to natural and pest hazards. It helps farmers recover when a palm dies or becomes unproductive.",
+  "covers": [
+   "Storm, hail, cyclone, flood, fire, earthquake, pest damage",
+   "Loss of palm from natural disasters",
+   "Unproductive palm after damage",
+   "Premium support from government"
+  ],
+  "not_covered": [
+   "Theft or war",
+   "Nuclear incidents",
+   "Human negligence"
+  ],
+  "who": "Farmers with at least 5 healthy coconut palms, aged 4–60 for dwarf/hybrid and 7–60 for tall, can buy this policy.",
+  "source": "2c30494704d31465"
+ },
+ "government-of-india-pmfby-and-rwbcis": {
+  "summary": "The PMFBY is a crop insurance scheme that helps farmers cover losses from natural risks that cannot be prevented. It is managed by the Government of India for all farmers in the country.",
+  "covers": [
+   "Losses from natural risks after sowing until harvest",
+   "Coverage for all non‑preventable natural perils",
+   "Support for all crops in the scheme",
+   "Claims processed through a digital portal"
+  ],
+  "not_covered": [
+   "Specific crop disease losses",
+   "Deliberate or negligent damage",
+   "Losses caused by pests or wild animals unless covered by add‑ons"
+  ],
+  "who": "Farmers of any age who grow crops under the scheme can buy it, with premium help from the government.",
+  "source": "606675aaae9f5eb7"
+ },
+ "government-of-india-weather-based-crop-insurance-rwbcis": {
+  "summary": "This policy protects farmers from financial loss when bad weather damages their crops. It is designed to help cultivators recover from weather-related crop failures.",
+  "covers": [
+   "Deficit or excess rainfall",
+   "High or low temperature",
+   "Relative humidity and wind speed",
+   "Adverse weather causing crop loss"
+  ],
+  "not_covered": [
+   "Losses arising out of war",
+   "Nuclear risks",
+   "Malicious damage and preventable risks"
+  ],
+  "who": "Cultivators and farmers growing notified food crops, oilseeds, or annual commercial and horticultural crops.",
+  "source": "bb51515fbd9c9d03"
+ },
+ "iffco-tokio-agriculture-pump-set": {
+  "summary": "This policy protects your agriculture pump set. It covers damage or loss to your insured pump set.",
+  "covers": [
+   "Damage or loss to insured pump sets",
+   "Breakdown or burning out of parts",
+   "Failure of insured appliance parts during normal use"
+  ],
+  "not_covered": [],
+  "who": "It protects the person, company, or entity named as the insured in the schedule.",
+  "source": "7b1f7b807fa41dae"
+ },
+ "iffco-tokio-unified-package-insurance-scheme": {
+  "summary": "This policy is an insurance contract that pays for covered damages or events. It protects the person, company, or entity named as the insured in the schedule.",
+  "covers": [
+   "Damages covered under the policy",
+   "Perils covered under the policy",
+   "Contingencies covered under the policy"
+  ],
+  "not_covered": [
+   "Damages not covered under the policy",
+   "Perils not covered under the policy",
+   "Contingencies not covered under the policy"
+  ],
+  "who": "",
+  "source": "d01aea38f66c33d5"
+ },
+ "tata-aig-weather-insurance": {
+  "summary": "This is a weather insurance policy by Tata AIG. It protects any person whose property, crop, or economic activities are insured.",
+  "covers": [
+   "Compensation for deviation of observed weather index from strike",
+   "Payouts based on pre-agreed sums when claims are triggered",
+   "Sum insured for insured property, crops, or activities"
+  ],
+  "not_covered": [
+   "Damages, perils, properties, or contingencies listed as exclusions",
+   "Expenses from diminished output caused by anything other than weather deviation",
+   "Expenses from increased operational costs not caused by weather deviation"
+  ],
+  "who": "",
+  "source": "ac9745cef8c918eb"
+ },
+ "care-health-care-senior": {
+  "summary": "Care Senior is a health insurance plan for senior citizens that covers hospital stays, outpatient visits, and yearly health checks. It is designed to protect older adults by paying most costs of illness and treatment.",
+  "covers": [
+   "Hospitalization up to sum insured",
+   "Outpatient (OPD) cover 150% increase with no claim bonus",
+   "Annual health check‑up for all members",
+   "Optional cover for doctor consultation, diagnostics and pharmacy"
+  ],
+  "not_covered": [
+   "Pre‑policy medical check‑up is at the underwriter’s discretion",
+   "No mention of coverage for pre‑existing illness waiting period",
+   "No detail on coverage limits for specific illnesses beyond the listed sub‑limits"
+  ],
+  "who": "Available to people aged 60 and above, with a co‑payment option for those 61 and older.",
+  "source": "4e9c8f2061f483cb"
+ },
+ "care-health-care-supreme": {
+  "summary": "This is a health insurance contract by Care Health Insurance Limited. It protects the policy holder and insured persons when a valid claim is made.",
+  "covers": [
+   "Expenses reasonably and necessarily incurred up to specified limits",
+   "In-patient care requiring hospital stay for more than 24 hours",
+   "Day care treatment requiring less than 24 hours",
+   "Treatment at an AYUSH Hospital"
+  ],
+  "not_covered": [
+   "Treatment normally taken on an out-patient basis"
+  ],
+  "who": "",
+  "source": "4d992ba5232acef7"
+ },
+ "go-digit-digit-health-insurance-policy": {
+  "summary": "This is the Digit Health Insurance Policy. It protects your health and helps pay for medical costs.",
+  "covers": [
+   "Hospitalization cover",
+   "Organ donor expenses",
+   "Emergency air ambulance",
+   "Maternity benefit wallet and newborn cover"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "1d6273cb588eefa1"
+ },
+ "hdfc-ergo-myoptima-secure": {
+  "summary": "This policy is an insurance contract that pays for medical expenses when you need treatment in a hospital or at home. It protects the person named in the policy schedule.",
+  "covers": [
+   "Hospitalization for illness or injury",
+   "Day care treatment",
+   "Treatment at home",
+   "Medical expenses"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "2ad4e033cb5caed9"
+ },
+ "hdfc-ergo-myhealth-women-suraksha": {
+  "summary": "my:health Women Suraksha covers women’s health with cancer, major illness, surgery, cardiac and assault injuries. It protects women in a family from many diseases and injuries.",
+  "covers": [
+   "Cancer cover for breast, cervix, uterus and other cancers",
+   "Coverage for major illnesses like lupus, rheumatoid arthritis",
+   "Surgical procedures such as mastectomy, hysterectomy, cardiac operations",
+   "Assault and burn injury cover for death or permanent disability"
+  ],
+  "not_covered": [
+   "Pre‑existing conditions declared more than 3 years before first policy",
+   "Pregnancy and newborn complications after 1 year waiting period",
+   "Certain listed conditions such as severe ulcerative colitis, deafness, blindness"
+  ],
+  "who": "Women aged 18 to 65 (or 18 to 40 for pregnancy cover) and eligible relatives in the family can buy this policy.",
+  "source": "4d08620626889e35"
+ },
+ "icici-lombard-arogya-sanjeevani": {
+  "summary": "This policy pays for medical treatment when you stay in a hospital. It protects the insured persons named in the schedule.",
+  "covers": [
+   "Hospitalization for illness or injury",
+   "Day care treatments",
+   "AYUSH treatments in approved facilities",
+   "Medical advice from a qualified practitioner"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "1b88c460e9ada76d"
+ },
+ "iffco-tokio-essential-health-plan": {
+  "summary": "This policy is health insurance that covers medical treatment and hospital stays. It protects the insured person and their family members.",
+  "covers": [
+   "Hospital stays for more than 24 hours",
+   "AYUSH medical and hospitalization treatments",
+   "Medical treatment taken at home",
+   "Additional benefits and extra coverages"
+  ],
+  "not_covered": [],
+  "who": "This policy covers the insured person, spouse, dependent parents, children, and other dependent family members living together.",
+  "source": "d8ae587527773102"
+ },
+ "national-insurance-arogya-sanjeevani": {
+  "summary": "This policy is health insurance to help pay medical bills. It protects the insured persons named in the schedule.",
+  "covers": [
+   "Hospitalization for illness or injury",
+   "Day care treatment procedures",
+   "AYUSH medical and hospitalization treatments",
+   "Emergency care management"
+  ],
+  "not_covered": [
+   "Out-patient basis treatments normally taken",
+   "Coverage during renewal periods with no premium received"
+  ],
+  "who": "The policy can cover the proposer, legally wedded spouse, parents, parents-in-law, and dependent children.",
+  "source": "85e223657ff320e0"
+ },
+ "national-insurance-national-critical-illness": {
+  "summary": "This policy pays money if you are first diagnosed with a serious illness. It protects you and your family members.",
+  "covers": [
+   "Cancer of specified severity",
+   "First heart attack of specified severity",
+   "Kidney failure requiring regular dialysis",
+   "Major organ or bone marrow transplant"
+  ],
+  "not_covered": [],
+  "who": "Proposers must be between eighteen and sixty five years of age.",
+  "source": "ecdce1b155c563c2"
+ },
+ "national-insurance-national-hospi-cash": {
+  "summary": "This policy pays daily cash during hospital stays. It protects individual persons and families.",
+  "covers": [
+   "Daily cash for illness hospital stays",
+   "Daily cash for accident hospital stays",
+   "ICU hospital stay cash benefits",
+   "AYUSH treatment hospital stay cash"
+  ],
+  "not_covered": [],
+  "who": "Proposers aged between 18 and 65 years, along with eligible family members, can buy it.",
+  "source": "55c7b1acf18c93d6"
+ },
+ "national-insurance-national-mediclaim-policy-individual": {
+  "summary": "This is a health insurance policy that pays for hospital costs when you are sick or hurt. It protects people who need medical care and hospital stays.",
+  "covers": [
+   "Hospital room and intensive care charges",
+   "Doctor and surgeon fees",
+   "Medicines and diagnostic tests",
+   "Ambulance charges"
+  ],
+  "not_covered": [
+   "Psychological counselling without hospital stay"
+  ],
+  "who": "",
+  "source": "8401cfc5d021e4c7"
+ },
+ "national-insurance-national-senior-citizen-mediclaim": {
+  "summary": "This policy gives money for hospital or home treatment when an older person is sick or hurt. It is for people who have paid the bill.",
+  "covers": [
+   "Hospital treatment for sickness or injury",
+   "Day care treatment",
+   "Home treatment under a doctor’s advice",
+   "AYUSH treatments at approved centres"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "f391cc2029e38b0a"
+ },
+ "national-insurance-new-national-parivar-mediclaim": {
+  "summary": "This policy pays for medical treatment when you are sick or hurt. It protects you and your family members.",
+  "covers": [
+   "Hospital stay for illness or disease",
+   "Bodily injury due to an accident",
+   "Day care treatment at a center",
+   "Treatment under domiciliary hospitalisation at home"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "58ca92478ff3c1b1"
+ },
+ "national-insurance-universal-health-insurance": {
+  "summary": "This policy pays for medical treatment in a hospital when you are sick or hurt. It protects you and your family members named in the plan.",
+  "covers": [
+   "Hospital care for illness or disease",
+   "Treatment for injury due to an accident",
+   "Day care treatment at a day care center",
+   "Reasonable and customary charges for necessary treatment"
+  ],
+  "not_covered": [],
+  "who": "You can cover yourself only, or up to 5 or 7 family members including yourself.",
+  "source": "f3b8386002bb3afc"
+ },
+ "new-india-assurance-asha-kiran-policy": {
+  "summary": "This policy pays for hospital care for families and personal accidents for parents. It protects parents with girl children and their dependents.",
+  "covers": [
+   "Hospital room rent and nursing care",
+   "Surgeon and medical specialist fees",
+   "Pharmacy, consumables, and diagnostics",
+   "Personal accident cover for parents"
+  ],
+  "not_covered": [
+   "Treatment of any injury due to suicidality",
+   "Psychological counselling without hospitalisation",
+   "Cost of organ for organ transplant"
+  ],
+  "who": "Parents between 18 and 65 years old with only girl children.",
+  "source": "749e00b44fd878ba"
+ },
+ "new-india-assurance-janata-mediclaim-policy": {
+  "summary": "This is a health insurance plan from New India Assurance. If you get sick or injured and a doctor says you must stay in a hospital, the company pays the hospital bills. This also covers surgery and day care. You can treat stroke, spine, or leg injuries at home if the doctor tells you to in writing. You must pay your fees on time to keep your cover. If you hide the truth about your health when buying this plan, the cover is canceled and your money is lost. Choose a hospital from the company's",
+  "covers": [
+   "Hospital bills for sickness or injury"
+  ],
+  "not_covered": [],
+  "who": "Any person named in the policy paper",
+  "source": "b0c793f71d9314fb"
+ },
+ "new-india-assurance-new-india-mediclaim-policy": {
+  "summary": "This policy pays for your hospital bills. It protects you and your family.",
+  "covers": [
+   "Hospitalisation expenses in India",
+   "Medical expenses thirty days before hospitalisation",
+   "Medical expenses sixty days after discharge"
+  ],
+  "not_covered": [
+   "Outpatient treatments"
+  ],
+  "who": "Persons between the age of 18 years and 65 years can take this policy.",
+  "source": "8c64a0091d2efccc"
+ },
+ "new-india-assurance-universal-health-insurance": {
+  "summary": "This is a health insurance plan from New India Assurance for employees and their family members. It pays for hospital bills if someone stays in a hospital for more than 24 hours or needs urgent emergency care. To keep the policy, you must tell the truth about your health. If you lie, the cover stops and your money is kept by the company. You also have a short time window to pay your premium. If you pay late, the cover stops during the unpaid time.",
+  "covers": [
+   "Hospital treatment for sudden new illness or injury: The policy pays for treatment if the person stays in a hospital for more than 24 hours. This includes a single illness or injury.",
+   "Emergency care: The policy covers care for sudden symptoms that need immediate medical help to prevent death or serious health damage."
+  ],
+  "not_covered": [
+   "Misleading information: If the policy holder hides important facts or gives wrong information, the policy becomes void. All money paid is lost.",
+   "Time with no payment: The policy does not provide cover during any period where the premium money has not been received.",
+   "Who treats you: The doctor treating you cannot be the person insured or a close family member."
+  ],
+  "who": "Employees, their eligible family members, and group members named in the policy schedule.",
+  "source": "21e5145eb9993836"
+ },
+ "new-india-assurance-yuva-bharat-health-policy": {
+  "summary": "Yuva Bharat Health Policy covers hospital stays and many medical treatments. It is for people who want protection for illness, injury, or pregnancy.",
+  "covers": [
+   "hospitalisation expenses",
+   "medical second opinion",
+   "newborn baby coverage",
+   "maternity coverage"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "5c76593a94bd9633"
+ },
+ "niva-bupa-saral-suraksha-bima-personal-accident": {
+  "summary": "This policy is from Niva Bupa. It covers you if you have an accident.\n\nIf you die from an accident, the company pays 100% of your Sum Insured. This must happen within 12 months of the accident.\n\nIf you get Permanent Partial Disablement from an accident, the company pays a part of your Sum Insured. This must also happen within 12 months of the accident.\n\nAccident means a sudden, unexpected event caused by outside force.\n\nIf you lie or hide important facts, the policy is cancelled and your fee",
+  "covers": [
+   "Death by accident within 12 months",
+   "Permanent Partial Disablement by accident within 12 months"
+  ],
+  "not_covered": [],
+  "who": "People named in the policy schedule",
+  "source": "54d94d3337da6a67"
+ },
+ "niva-bupa-senior-first": {
+  "summary": "This policy helps pay for medical costs. It covers regular medicine (Allopathic) and Indian systems like AYUSH. You must get treatment in India. Money not used in a year is gone. If you stop paying, you have 30 days to pay to keep the cover. Claims are paid to the hospital or to you.",
+  "covers": [
+   "Allopathic",
+   "AYUSH"
+  ],
+  "not_covered": [
+   "Doctors outside India"
+  ],
+  "who": "People in India",
+  "source": "7cb67cc79aeed3d7"
+ },
+ "oriental-insurance-arogya-sanjeevani-policy": {
+  "summary": "This policy is health insurance to pay for hospital costs when you are sick or hurt. It protects the people named in the schedule.",
+  "covers": [
+   "Hospitalization for illness or injury",
+   "Day care centre treatments",
+   "AYUSH treatments",
+   "Medical advice from a qualified practitioner"
+  ],
+  "not_covered": [
+   "Out-patient basis treatment normally taken",
+   "Periods without received premium",
+   "Treatment without hospitalization where required"
+  ],
+  "who": "The policy covers the proposer, legally wedded spouse, parents, parents-in-law, and dependent children between the ages of 3 months to 25 years.",
+  "source": "cd04dc1188900bbf"
+ },
+ "oriental-insurance-happy-family-floater-policy-2021": {
+  "summary": "This policy pays for medical treatment when you get sick or hurt. It protects you and your family.",
+  "covers": [
+   "Hospitalization for medical or surgical treatment",
+   "Domiciliary treatment at home",
+   "Ambulance service charges",
+   "Dental treatment"
+  ],
+  "not_covered": [
+   "Out-patient treatment normally taken",
+   "Cosmetic eye surgeries and Lasik",
+   "Cost of spectacles and contact lenses"
+  ],
+  "who": "The insured person and family members like spouse, dependent children, parents, and dependent siblings can be covered.",
+  "source": "91d56f28ff4ae69b"
+ },
+ "reliance-general-personal-accident-policy": {
+  "summary": "This policy pays money if an accident causes injury, death, or loss of body parts. It protects the insured person and their legal representatives.",
+  "covers": [
+   "Death due to an accident",
+   "Loss of sight or limbs",
+   "Permanent total disablement from work",
+   "Transportation of dead body"
+  ],
+  "not_covered": [],
+  "who": "A person accepted by the company who meets eligibility and pays the premium.",
+  "source": "351c0bd8def24048"
+ },
+ "royal-sundaram-family-plus": {
+  "summary": "This policy provides insurance cover for you and insured persons up to the sum insured. It protects you against payable claims arising from illness or injury.",
+  "covers": [
+   "Illness or injury during the policy period",
+   "Alternative treatments like Ayurveda and Homeopathy",
+   "Domiciliary hospitalisation at home",
+   "Critical illnesses like cancer or multiple sclerosis"
+  ],
+  "not_covered": [
+   "Other causes of neurological damage such as SLE and HIV"
+  ],
+  "who": "",
+  "source": "fdf72bc4c22e08a1"
+ },
+ "sbi-general-arogya-supreme": {
+  "summary": "Arogya Supreme covers accidents, illnesses, medical and dental treatment for insured persons.",
+  "covers": [
+   "Accident cover",
+   "Illness cover",
+   "Associated medical expenses",
+   "Dental treatment"
+  ],
+  "not_covered": [
+   "Pharmacy and consumables",
+   "Implants and medical devices",
+   "Diagnostics"
+  ],
+  "who": "",
+  "source": "ef41f76aff5b792f"
+ },
+ "star-health-family-health-optima": {
+  "summary": "This policy is the Family Health Optima Insurance Plan offered by Star Health. It protects families and individuals by covering various medical treatments and hospital care.",
+  "covers": [
+   "Hospital care and inpatient treatments",
+   "Day care treatments and surgeries",
+   "AYUSH treatments and hospital stays",
+   "Dental treatments and home medical treatment"
+  ],
+  "not_covered": [
+   "Treatment normally taken on an out-patient basis"
+  ],
+  "who": "",
+  "source": "7feba041b251ab43"
+ },
+ "star-health-senior-citizens-red-carpet": {
+  "summary": "This is a health insurance policy. It protects senior citizens.",
+  "covers": [
+   "Hospitalization room and nursing expenses",
+   "Modern treatments",
+   "ICU charges",
+   "Day care procedures"
+  ],
+  "not_covered": [],
+  "who": "Anyone from the age of 60 and up to the age of 75 can buy it.",
+  "source": "19ec6422f9abc9bc"
+ },
+ "tata-aig-medicare-lite": {
+  "summary": "This policy provides medical and hospitalisation coverage. It protects insured persons and their families.",
+  "covers": [
+   "In-Patient Treatment and hospitalisation",
+   "Pre and post-hospitalisation expenses",
+   "Day care treatment",
+   "Ambulance cover"
+  ],
+  "not_covered": [
+   "Obesity and cosmetic surgery",
+   "War or nuclear attacks",
+   "Intentional self-injury or suicide"
+  ],
+  "who": "",
+  "source": "f0807ead5ef131a7"
+ },
+ "aditya-birla-sun-life-saral-jeevan-bima": {
+  "summary": "This policy provides life insurance cover. It protects the life insured and their family.",
+  "covers": [
+   "Death benefit when the life insured dies",
+   "Maturity benefit when the policy reaches maturity",
+   "Insurance cover during the grace period"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "173a48ace579f22d"
+ },
+ "axis-max-life-saral-jeevan-bima": {
+  "summary": "This is a life insurance policy that financially protects you and your loved ones. It protects the policyholder and their designated beneficiaries.",
+  "covers": [
+   "Death due to accident",
+   "Benefits under the policy",
+   "Refund of premiums under certain conditions",
+   "Long-term protection and savings solutions"
+  ],
+  "not_covered": [
+   "Death other than due to accident during the waiting period"
+  ],
+  "who": "",
+  "source": "7da3d12d27dfe112"
+ },
+ "bajaj-life-saral-jeevan-bima": {
+  "summary": "This policy provides life insurance coverage to protect your family in case of your death. It is designed for individuals meeting the age requirements who wish to secure financial support for their loved ones.",
+  "covers": [
+   "Life cover to protect your family in case of death",
+   "Sum Assured on death after waiting period",
+   "Accidental death during the waiting period"
+  ],
+  "not_covered": [
+   "No maturity benefit is payable under this policy",
+   "No riders are available under this product",
+   "No surrender value is available under this policy"
+  ],
+  "who": "This plan can be purchased by individuals with a minimum entry age of 18 years and a maximum entry age of 65 years.",
+  "source": "4997558ac0b46ddb"
+ },
+ "bandhan-life-saral-jeevan-bima": {
+  "summary": "This is a life insurance plan that protects the life assured and pays out benefits. It provides financial security to the beneficiary or family.",
+  "covers": [
+   "Death benefit upon the death of the life assured",
+   "Death due to accident during the waiting period",
+   "Refund of premiums paid upon cancellation within the review period"
+  ],
+  "not_covered": [
+   "Sum Assured is not paid for non-accidental death during waiting period"
+  ],
+  "who": "",
+  "source": "79f86ad0d476eec1"
+ },
+ "bharti-axa-life-grameen-jeevan-bima": {
+  "summary": "This is a life insurance plan that provides financial security and protection. It protects your family in your absence.",
+  "covers": [
+   "Death benefit to your nominee if you pass away",
+   "Return of 100% of premiums paid under certain options",
+   "Tax benefits on premiums paid and benefits received"
+  ],
+  "not_covered": [
+   "No maturity benefit under the pure protection option",
+   "No benefit payable if death occurs while policy is lapsed"
+  ],
+  "who": "Individuals aged 18 to 60 years can buy this plan.",
+  "source": "8df3af30ab13e41e"
+ },
+ "government-of-india-pmjjby-jeevan-jyoti-life-insurance-10-year-note-2025": {
+  "summary": "This is an affordable life insurance policy that protects low-income families. It provides financial support if the subscriber passes away.",
+  "covers": [
+   "Subscriber death from any cause",
+   "Natural death",
+   "Accidental death",
+   "Death during natural disasters or pandemics"
+  ],
+  "not_covered": [],
+  "who": "People aged 18 to 50 years who have a savings bank or post office account can buy it.",
+  "source": "ffff2545afab82aa"
+ },
+ "go-digit-digit-cattle-insurance": {
+  "summary": "This policy pays for losses if your cattle die. It protects cattle owners.",
+  "covers": [
+   "Death of insured cattle from fire or electrocution",
+   "Death of cattle from snake-bite or wild life attack",
+   "Death of cattle from drowning or poisoning",
+   "Death of cattle from riot, strike, or road accident"
+  ],
+  "not_covered": [],
+  "who": "It is for the cattle owner named in the policy schedule.",
+  "source": "889029cd7661e97a"
+ },
+ "icici-lombard-cattle-insurance": {
+  "summary": "This policy protects your cattle against unexpected death from accidents or natural events. It protects cattle owners who insure their animals.",
+  "covers": [
+   "Fire and electrocution",
+   "Snake-bite and wild life attack",
+   "Drowning and poisoning",
+   "Riot and strike"
+  ],
+  "not_covered": [
+   "Accidents while being transported by air or sea",
+   "Accidents in transit beyond 50 kms",
+   "Consequential loss whatsoever nature"
+  ],
+  "who": "",
+  "source": "2d4a91083264657b"
+ },
+ "icici-lombard-livestock-insurance": {
+  "summary": "This policy pays money if your farm animals die from accidents or natural events. It protects animal owners who insure their livestock.",
+  "covers": [
+   "Fire",
+   "Electrocution",
+   "Snake-Bite",
+   "Wild life Attack"
+  ],
+  "not_covered": [
+   "War or nuclear damage",
+   "Accidents during air or sea transport",
+   "Consequential loss whatsoever nature"
+  ],
+  "who": "",
+  "source": "d59053ce6bf8960a"
+ },
+ "liberty-general-livestock-and-pet-connect": {
+  "summary": "This insurance pays you if your four-legged animal dies from accidents, bad weather, or sickness. It works for most farm animals and pets. You do not get money if the animal was already sick, if you hurt it, or if it dies within the first two weeks. Some sicknesses are not covered unless you show proof of vaccination.",
+  "covers": [
+   "Death of your animal due to accidents",
+   "Death due to storms, floods, fires, or earthquakes",
+   "Damage from planes, riots, or strikes",
+   "Death from surgery after an accident or sickness"
+  ],
+  "not_covered": [
+   "Injury or death if you hurt your animal on purpose",
+   "Sickness that happened before the policy started",
+   "Death within 15 days of the policy start (unless you renewed without a break)"
+  ],
+  "who": "People who keep animals like cows, goats, pigs, horses, or pet dogs and cats.",
+  "source": "ba4db007d3d87a69"
+ },
+ "sbi-general-livestock": {
+  "summary": "This policy covers loss of livestock due to various perils and offers add‑on cover for theft and permanent disablement. It protects farmers and livestock owners.",
+  "covers": [
+   "Death of livestock from natural calamities",
+   "Loss from fire",
+   "Accident or disease during policy period",
+   "Theft of animal"
+  ],
+  "not_covered": [
+   "Malicious or wilful injury to the animal",
+   "Diseases contracted before coverage starts",
+   "Intentional slaughter of the animal"
+  ],
+  "who": "",
+  "source": "bcd8567b8892756f"
+ },
+ "sbi-general-sheep-and-goat-insurance": {
+  "summary": "This policy pays for the death of your sheep or goat. It protects the person named as the insured in the schedule.",
+  "covers": [
+   "Death due to fire, lightning, or explosion",
+   "Death from storms, floods, or earthquakes",
+   "Death caused by surgical operations or accidents",
+   "Death from diseases caught during the policy"
+  ],
+  "not_covered": [
+   "Willful injury, neglect, or overloading of the animal",
+   "Theft or clandestine sale of the animal",
+   "Accidents or diseases before the risk starts"
+  ],
+  "who": "The person named as the insured in the schedule.",
+  "source": "a7f2850a84726b44"
+ },
+ "tata-aig-pashu-suraksha-bima": {
+  "summary": "This is a policy for animals (cattle, sheep, goats, pigs, camels, horses, elephants, pets) in the notified geographical area. It pays a set amount if the animal dies from covered causes like accidents, diseases, surgery, riots, strikes, or short travel. The amount paid is the Sum Insured or market value, whichever is less, after satisfactory proof of death is given. Not covered are deaths from war, nuclear events, legal liability, long travel (over 80 km without add-on), or claims without an",
+  "covers": [
+   "Animal death from accident, disease, surgery, riot, strike, or travel (up to 80 km)",
+   "Payment after proof of death (limit: Sum Insured or market value, whichever is less)"
+  ],
+  "not_covered": [
+   "Death or disability from war, invasion, nuclear events, or legal liability",
+   "Travel (transit) covering more than 80 km (unless added on)",
+   "Claims without intact ear tag or microchip (relaxation possible as per conditions)"
+  ],
+  "who": "Animal owner (Insured) in the notified geographical area",
+  "source": "63103138828d3b7e"
+ },
+ "universal-sompo-cattle-insurance": {
+  "summary": "Universal Sompo Cattle Insurance protects the death of your cows, buffaloes, bulls, sheep or goats from accidents, diseases or certain violent events. It pays the market value of the animal up to the sum insured.",
+  "covers": [
+   "Death from accidents like fire, flood, storm, earthquake",
+   "Death from diseases caught during the policy period",
+   "Death after surgical operations",
+   "Death caused by riots or strikes"
+  ],
+  "not_covered": [
+   "Injury or loss caused by willful neglect or misuse",
+   "Deaths that happen before the policy starts or within 15 days of start",
+   "Theft, illegal sale, war, nuclear events, air/sea transport, partial disability"
+  ],
+  "who": "Farmers or livestock owners who keep cattle, buffaloes, bulls, sheep or goats for work or personal use.",
+  "source": "5ddeae235fd6a4a0"
+ },
+ "go-digit-bharat-griha-raksha": {
+  "summary": "This is a home insurance policy that protects your home building and home contents. It is designed to cover physical loss, damage, or destruction caused by unforeseen events.",
+  "covers": [
+   "Home Building",
+   "Home Contents",
+   "General Contents",
+   "Valuable Contents"
+  ],
+  "not_covered": [
+   "Fire caused by burning of Insured Property by order of any Public Authority",
+   "Loss or damage caused by normal cracking, settlement or bedding down of new structures",
+   "Loss caused by defective design, workmanship or use of defective materials"
+  ],
+  "who": "",
+  "source": "94407eaadc850c2a"
+ },
+ "icici-lombard-bharat-griha-raksha": {
+  "summary": "Bharat Griha Raksha is a home insurance policy from ICICI Lombard. It protects your house building and the things inside it.",
+  "covers": [
+   "Damage from fire",
+   "Explosion or implosion loss",
+   "Lightning strike damage",
+   "Earthquake, flood or landslide damage"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "5be8487c3803af16"
+ },
+ "iffco-tokio-bharat-griha-raksha": {
+  "summary": "Bharat Griha Raksha is a home insurance plan that protects your house and the things inside it. It helps you recover if your home is damaged by certain natural or accidental events.",
+  "covers": [
+   "Fire damage to the house",
+   "Explosion or implosion damage",
+   "Earthquake or volcanic eruption damage",
+   "Storm, cyclone, flood or tsunami damage"
+  ],
+  "not_covered": [],
+  "who": "",
+  "source": "87effc0fabd28ca3"
+ },
+ "new-india-assurance-bharat-griha-raksha": {
+  "summary": "This is Bharat Griha Raksha policy from New India Assurance. You pay the premium to protect your house. It covers fire, explosion, lightning, earthquake, storm, and flood. It also covers theft of your contents. The policy covers your building and the things inside. If money is involved, check the Policy Schedule for the exact amount. Always keep the policy documents safe.",
+  "covers": [
+   "Building",
+   "Contents",
+   "Special Items"
+  ],
+  "not_covered": [
+   "Old buildings with weak walls/roofs",
+   "Damage from normal use",
+   "Things not insured"
+  ],
+  "who": "You (the person who bought it)",
+  "source": "793b7ba1f0a9335f"
+ },
+ "sbi-general-bharat-griha-raksha": {
+  "summary": "Bharat Griha Raksha is a home insurance plan that protects your house and its belongings. It helps pay for damage from many natural and accidental events.",
+  "covers": [
+   "Fire damage",
+   "Explosion or implosion",
+   "Lightning strikes",
+   "Earthquake or volcanic eruption"
+  ],
+  "not_covered": [
+   "Unlawful occupation of the home",
+   "Acts of terrorism (except where a special clause applies)",
+   "Bursting or overflow of water tanks, pipes and apparatus"
+  ],
+  "who": "",
+  "source": "eba1d28959b4cb0b"
+ },
+ "tata-aig-bharat-griha-raksha": {
+  "summary": "Bharat Griha Raksha is a home insurance plan that protects your house and its contents. It is sold by Tata AIG for people who own a dwelling.",
+  "covers": [
+   "Fire damage to the home",
+   "Lightning strikes",
+   "Storm or flood damage",
+   "Explosion damage"
+  ],
+  "not_covered": [
+   "Damage from war or nuclear events",
+   "Acts of terrorism",
+   "Intentional damage by the owner"
+  ],
+  "who": "It can be bought by any person who owns a house, including families and individuals who live in villages.",
+  "source": "70cc9074af4507eb"
+ },
+ "go-digit-two-wheeler-insurance": {
+  "summary": "This policy pays for damage or loss to your motorized two-wheeler vehicle. It protects the vehicle owner against accidents, theft, and natural events.",
+  "covers": [
+   "Fire, explosion, self-ignition or lightning",
+   "Burglary, housebreaking or theft",
+   "Earthquake, flood, storm or other natural events",
+   "Accidental external means and malicious acts"
+  ],
+  "not_covered": [
+   "Loss of accessories by theft unless the vehicle is stolen",
+   "Damage while driving under the influence of liquor or drugs"
+  ],
+  "who": "The registered owner of the vehicle who holds an effective driving license.",
+  "source": "5282d0d800dc7754"
+ },
+ "go-digit-two-wheeler-liability-only": {
+  "summary": "This policy pays for harm or damage caused to other people by your two-wheeler vehicle. It protects the vehicle owner against legal costs and claims from third parties.",
+  "covers": [
+   "Death of or injury to any person",
+   "Damage to property belonging to others",
+   "Court costs and legal expenses",
+   "Any driver permitted by the insured"
+  ],
+  "not_covered": [
+   "Intentional self-injury, suicide, or attempted suicide",
+   "Accidents under the influence of alcohol or drugs",
+   "Vehicle use not in accordance with limitations"
+  ],
+  "who": "The registered owner of the vehicle who holds an effective driving license.",
+  "source": "24a1b6203d08756d"
+ },
+ "icici-lombard-bundled-two-wheeler": {
+  "summary": "This policy pays for damage to your two-wheeler and injury to the owner-driver. It protects the person who owns and drives the insured vehicle.",
+  "covers": [
+   "Loss or damage to the vehicle by fire or theft",
+   "Accidental external damage to the vehicle",
+   "Damage from natural events like storms and floods",
+   "Injury or death of the owner-driver"
+  ],
+  "not_covered": [
+   "Consequential loss, wear and tear, or breakdown",
+   "Damage when driving under the influence of alcohol or drugs",
+   "Intentional self-injury, suicide, or attempted suicide"
+  ],
+  "who": "The registered owner of the vehicle who holds an effective driving license.",
+  "source": "7e09e41d426a6d21"
+ },
+ "icici-lombard-two-wheeler-package": {
+  "summary": "This policy pays for loss or damage to your two wheeler and covers personal accidents. It protects the owner of the vehicle.",
+  "covers": [
+   "Loss or damage to the vehicle",
+   "Fire, explosion, self-ignition or lightning",
+   "Burglary, housebreaking or theft",
+   "Personal accident cover for owner-driver"
+  ],
+  "not_covered": [
+   "Consequential loss, wear and tear, and mechanical breakdown",
+   "Damage to tyres and tubes unless damaged at the same time",
+   "Loss or damage while driving under the influence"
+  ],
+  "who": "The owner-driver of the vehicle.",
+  "source": "c17aaa1f161dc69c"
+ },
+ "raheja-qbe-two-wheeler-liability": {
+  "summary": "This policy gives money if a two‑wheeler accident causes death, injury, or property damage to others and covers the owner‑driver’s injuries. It protects the rider who owns the bike and has a valid licence.",
+  "covers": [
+   "Liability for death or injury of others",
+   "Liability for damage to third‑party property",
+   "Cover for owner‑driver injuries and death",
+   "Defence costs and inquest representation"
+  ],
+  "not_covered": [
+   "Self‑inflicted injury or suicide",
+   "Accidents while drunk or on drugs",
+   "Injury to a person who is not the registered owner or named insured"
+  ],
+  "who": "It is for a person who is the registered owner of the two‑wheeler, is named in the policy, and has a valid driving licence.",
+  "source": "f9625db5520b8ff2"
+ },
+ "sbi-general-commercial-vehicle-and-tractor": {
+  "summary": "This policy protects your tractor and farm vehicles from money loss. It keeps farmers safe when their vehicles break down or face trouble.",
+  "covers": [
+   "Loss or damage to your tractor and vehicle",
+   "Legal injury and damage caused to third parties",
+   "Personal accident cover for the vehicle owner",
+   "Personal accident cover for paid driver and cleaner"
+  ],
+  "not_covered": [
+   "Normal wear and tear and old age",
+   "Mechanical or electrical breakdown",
+   "Damage when driver has no valid license"
+  ],
+  "who": "Any individual who owns a farm vehicle can buy this policy.",
+  "source": "c6144ce07088a6b6"
+ }
+}

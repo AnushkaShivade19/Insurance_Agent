@@ -1,0 +1,146 @@
+@import '@fontsource/mukta/latin-400.css';
+@import '@fontsource/mukta/latin-700.css';
+@import '@fontsource/mukta/devanagari-400.css';
+@import '@fontsource/mukta/devanagari-700.css';
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Clean fintech: pure white, neutral greys, flat cards with hairline borders and no glow.
+   The logo's deep teal is the one accent; saffron orange only marks actions. Night is true black, neutral greys. */
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-alt: #f4f5f7;
+  --line: #eaecef;
+  --text: #121417;
+  --muted: #6b7178;
+  --ink: #00423e;
+  --ink-deep: #002f2c;
+  --ink-soft: #e7f2f0;
+  --on-ink: #ffffff;
+  --gold: #fa7501;
+  --gold-soft: #fff2e6;
+  --gold-ink: #b45300;
+  --coral: #e5484d;
+  --danger: #c62a2f;
+  --danger-soft: #fdecec;
+  --shadow: none;
+  --brand: #00423e;
+  --brand-deep: #001a18;
+  --orb-a: #4fd1c0;
+  --orb-b: #0b5e57;
+  color-scheme: light;
+}
+.dark {
+  /* Warm night, like Claude: charcoal, not black or blue, with cream text and a clay-orange accent. */
+  --bg: #262624;
+  --surface: #30302e;
+  --surface-alt: #383835;
+  --line: #43423e;
+  --text: #faf9f5;
+  --muted: #a6a39a;
+  --ink: #e8946a;
+  --ink-deep: #d97757;
+  --ink-soft: #3d302a;
+  --on-ink: #1f1e1d;
+  --gold: #d97757;
+  --gold-soft: #3d2d24;
+  --gold-ink: #f0ab85;
+  --coral: #f08a6c;
+  --danger: #ff8a80;
+  --danger-soft: #3a2323;
+  --shadow: none;
+  --brand: #c4643f;
+  --brand-deep: #1f1e1d;
+  --orb-a: #f5c4a1;
+  --orb-b: #a8502f;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-ink: var(--ink);
+  --color-ink-deep: var(--ink-deep);
+  --color-ink-soft: var(--ink-soft);
+  --color-on-ink: var(--on-ink);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-ink: var(--gold-ink);
+  --color-coral: var(--coral);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  /* brand blocks (cover card, Sakhi's call): teal by day, clay and charcoal at night */
+  --color-teal: var(--brand);
+  --color-deep: var(--brand-deep);
+  --color-saffron: #fa7501;
+  --color-saffron-light: #ffb26b;
+  --font-sans: 'Mukta', system-ui, 'Noto Sans', sans-serif;
+  --font-display: 'Mukta', system-ui, 'Noto Sans', sans-serif;
+  --shadow-soft: var(--shadow);
+}
+
+@layer base {
+  html { font-size: 16px; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-bg font-sans text-text antialiased; }
+  h1, h2, h3 { @apply font-bold tracking-tight text-text; text-wrap: balance; }
+  h1 { @apply text-[1.6rem] leading-tight; }
+  h2 { @apply text-xl leading-snug; }
+  h3 { @apply text-base leading-snug; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  ::selection { background: var(--ink-soft); }
+}
+
+@layer components {
+  .page { @apply mx-auto w-full max-w-xl space-y-6 px-4 pt-4 pb-28; }
+  .card { @apply rounded-2xl border border-line bg-surface p-4; }
+  .card-link { @apply transition active:scale-[0.98]; }
+  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-xl border border-line bg-surface px-5 font-semibold text-ink transition active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50; }
+  .btn-primary { @apply border-ink bg-ink text-on-ink; }
+  .btn-ink { @apply border-ink bg-ink text-on-ink; }
+  .btn-small { @apply min-h-10 px-4 text-sm; }
+  .input { @apply w-full min-h-12 rounded-xl border border-line bg-surface px-4 py-2.5 text-text transition outline-none placeholder:text-muted/70 focus:border-ink focus:ring-4 focus:ring-ink/15; }
+  .label { @apply mb-1.5 block text-sm font-semibold text-text; }
+  .tag { @apply inline-flex items-center gap-1 rounded-full bg-ink-soft px-2.5 py-0.5 text-xs font-semibold text-ink; }
+  .chip { @apply inline-flex min-h-10 shrink-0 cursor-pointer items-center gap-1.5 rounded-full bg-surface-alt px-4 text-sm font-semibold text-text transition active:scale-95 aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-on-ink; }
+  .icon-btn { @apply grid size-10 shrink-0 cursor-pointer place-items-center rounded-full border border-line bg-surface text-text transition active:scale-90; }
+  .scroll-row { @apply -mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none]; }
+  .eyebrow { @apply text-xs font-semibold tracking-wide text-muted uppercase; }
+  .section-head { @apply flex items-center justify-between; }
+}
+
+@keyframes rise { from { opacity: 0.001; transform: translateY(12px); } }
+@keyframes dot { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+@keyframes ring { from { transform: scale(1); opacity: 0.45; } to { transform: scale(1.7); opacity: 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes breathe { 50% { transform: scale(1.07); } }
+@keyframes shimmer { 50% { opacity: 0.55; } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes twinkle { 0%, 100% { opacity: 0.2; transform: scale(0.6) rotate(0deg); } 50% { opacity: 1; transform: scale(1) rotate(20deg); } }
+@keyframes float { 50% { transform: translateY(-6px); } }
+@keyframes drift-a { 50% { transform: translate(40px, 30px) scale(1.15); } }
+@keyframes drift-b { 50% { transform: translate(-50px, 40px) scale(0.9); } }
+@keyframes eq { from { transform: scaleY(0.25); } to { transform: scaleY(1); } }
+@keyframes settle { from { transform: scale(1.14); } }
+@utility rise { animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@utility typing-dot { animation: dot 1.2s infinite ease-in-out; }
+@utility pulse-ring { animation: ring 1.6s cubic-bezier(0.2, 0.6, 0.3, 1) infinite; }
+@utility spin-slow { animation: spin 7s linear infinite; }
+@utility spin-fast { animation: spin 1.6s linear infinite; }
+@utility breathe { animation: breathe 1.1s ease-in-out infinite; }
+@utility marquee { animation: marquee 40s linear infinite; }
+@utility twinkle { animation: twinkle 2.4s ease-in-out infinite; }
+@utility drift-a { animation: drift-a 14s ease-in-out infinite; }
+@utility drift-b { animation: drift-b 17s ease-in-out infinite; }
+@utility settle { animation: settle 6s cubic-bezier(0.2, 0.6, 0.2, 1) both; }
+@utility float { animation: float 3.2s ease-in-out infinite; }
+@utility skeleton { animation: shimmer 1.4s ease-in-out infinite; @apply rounded-2xl bg-surface-alt; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

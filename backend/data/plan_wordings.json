@@ -1,0 +1,14 @@
+[
+ {
+  "product": "Pashu Dhan Raksha (Livestock)",
+  "wording": "universal-sompo-cattle-insurance-policy-wording-wordings",
+  "terms": {"disease_waiting_days": 15},
+  "where": "page 3: diseases contracted within 15 days from the date of commencement"
+ },
+ {
+  "product": "Kisan Fasal Bima Yojana",
+  "wording": "bajaj-general-pmfby-policy-wording-wordings",
+  "terms": {"report_within_hours": 72},
+  "where": "page 6: immediate intimation within 72 hours"
+ }
+]
