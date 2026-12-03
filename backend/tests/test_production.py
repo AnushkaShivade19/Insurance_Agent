@@ -364,12 +364,38 @@ class ModelRouterTests(SimpleTestCase):
     def setUp(self):
         django_cache.clear()
 
-    def test_a_model_that_timed_out_is_tried_last_for_a_while_but_a_rate_limit_is_not(self):
+    def test_a_timed_out_model_goes_last_and_a_rate_limited_one_just_before_it(self):
         from core import llm
 
         entries = [("groq/big", "k1"), ("gemini/flash", "k2"), ("groq/small", "k3")]
         Timeout = type("Timeout", (Exception,), {})
         RateLimitError = type("RateLimitError", (Exception,), {})
         llm._health("gemini/flash").on_llm_error(Timeout())
-        llm._health("groq/big").on_llm_error(RateLimitError())
-        self.assertEqual(llm.healthy_first(entries), [("groq/big", "k1"), ("groq/small", "k3"), ("gemini/flash", "k2")])
+        llm._health("groq/big").on_llm_error(RateLimitError("Please try again in 12.5s."))
+        self.assertEqual(llm.healthy_first(entries), [("groq/small", "k3"), ("groq/big", "k1"), ("gemini/flash", "k2")])
+
+    def test_retry_after_is_read_from_the_header_or_the_message(self):
+        from core import llm
+
+        self.assertEqual(llm.retry_after(Exception("Rate limit reached. Please try again in 1m2.5s.")), 62.5)
+        self.assertEqual(llm.retry_after(Exception("Please try again in 7.66s")), 7.66)
+        response = type("R", (), {"headers": {"retry-after": "3"}})()
+        self.assertEqual(llm.retry_after(type("E", (Exception,), {"response": response})("limited")), 3.0)
+        self.assertIsNone(llm.retry_after(Exception("other")))
+
+    def test_the_answer_does_not_wait_for_a_model_that_is_limited_for_long(self):
+        from core import llm
+
+        from langchain_core.runnables import RunnableLambda
+
+        def limited(_):
+            raise RuntimeError("limited")
+
+        failing = RunnableLambda(limited)
+        with patch.object(llm, "models", side_effect=lambda role: {"agent": [("groq/big", "k1")], "router": [("groq/small", "k2")]}.get(role, [])), \
+                patch.object(llm, "chat_model", side_effect=lambda model, key: failing if model == "groq/big" else FakeListChatModel(responses=["small"])), \
+                patch.object(llm.time, "sleep") as sleep:
+            django_cache.set("llm-limited:groq/big", True, 60)
+            chain = llm._patient(lambda model: model)
+            self.assertEqual(chain.invoke("hi").content, "small")
+        sleep.assert_not_called()

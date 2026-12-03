@@ -1,5 +1,6 @@
 """The language model, through LiteLLM, so the provider is decided by the API key (see core/providers.py)."""
 import os
+import re
 import time
 from functools import lru_cache
 
@@ -45,12 +46,31 @@ def _down_key(model):
     return f"llm-down:{model}"
 
 
+def _limited_key(model):
+    return f"llm-limited:{model}"
+
+
+def retry_after(error):
+    """Seconds the provider asked us to wait after a rate limit, or None. Groq says "try again in 1m2.5s"."""
+    headers = getattr(getattr(error, "response", None), "headers", None) or {}
+    try:
+        if headers.get("retry-after"):
+            return float(headers["retry-after"])
+    except (TypeError, ValueError):
+        pass
+    found = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", str(error))
+    if found:
+        return int(found.group(1) or 0) * 60 + float(found.group(2))
+    return None
+
+
 def healthy_first(entries):
-    """The same models, those that failed a moment ago moved to the end (a circuit breaker)."""
+    """The same models: those that failed a moment ago last (a circuit breaker), rate-limited ones just before them."""
     from django.core.cache import cache
 
-    down = cache.get_many([_down_key(model) for model, _ in entries])
-    return sorted(entries, key=lambda entry: _down_key(entry[0]) in down)
+    keys = [_down_key(model) for model, _ in entries] + [_limited_key(model) for model, _ in entries]
+    found = cache.get_many(keys)
+    return sorted(entries, key=lambda entry: (_down_key(entry[0]) in found, _limited_key(entry[0]) in found))
 
 
 def _health(model):
@@ -60,10 +80,15 @@ def _health(model):
         raise_error = False
 
         def on_llm_error(self, error, **kwargs):
+            from django.core.cache import cache
+
             seconds = COOLDOWN_SECONDS.get(type(error).__name__)
             if seconds:
-                from django.core.cache import cache
                 cache.set(_down_key(model), type(error).__name__, seconds)
+            elif type(error).__name__ == "RateLimitError":
+                # Remembered for as long as the provider asked, so no later step of the answer waits for it.
+                wait = retry_after(error)
+                cache.set(_limited_key(model), True, max(1, round(min(wait if wait is not None else 5, 300))))
 
     return Health()
 
@@ -103,6 +128,11 @@ def _patient(prepare):
     best = prepare(chat_model(*good[0]))
 
     def wait(messages):
+        from django.core.cache import cache
+
+        # Worth waiting only when the provider said the limit clears within WAIT_SECONDS.
+        if cache.get(_limited_key(good[0][0])) or cache.get(_down_key(good[0][0])):
+            raise RuntimeError("The best model is still limited; the next one answers instead.")
         time.sleep(WAIT_SECONDS)
         return best.invoke(messages)
 

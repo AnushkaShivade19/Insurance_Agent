@@ -2,6 +2,7 @@
 import logging
 import math
 import re
+from concurrent.futures import ThreadPoolExecutor
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 
@@ -178,8 +179,11 @@ def search(query, product_type="", source_types=None, limit=5, skip_types=(), so
     """
     filters = {"product_type": product_type, "source_types": source_types, "skip_types": skip_types, "sources": sources}
     if vectors.on_postgres() and settings.SEARCH_IN_DATABASE:
-        keywords = vectors.keyword_matches(_word_groups(query), synonym_weight=SYNONYM_WEIGHT, **filters)
-        similar = _postgres_vector_scores(query, filters)
+        # The embedding is a call to another service: it runs while the database does the keyword search.
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            vector = pool.submit(_query_vector, query)
+            keywords = vectors.keyword_matches(_word_groups(query), synonym_weight=SYNONYM_WEIGHT, **filters)
+            similar = _postgres_vector_scores(vector, filters)
         chunk_of = _fetch
     else:
         corpus = _load()
@@ -206,9 +210,22 @@ def _fetch(ids):
     return KnowledgeChunk.objects.defer("embedding").in_bulk(list(ids))
 
 
-def _postgres_vector_scores(query, filters):
-    model = embeddings.model_id()
+def _query_vector(query):
+    """The query's embedding, or None when embeddings are off or paused. Touches no database (runs on a thread)."""
     if not embeddings.available() or cache.get(PAUSE_KEY):
+        return None
+    try:
+        return embeddings.embed_query(query)
+    except Exception as error:
+        logger.warning("Vector search failed, using keywords only for a while: %s", str(error)[:200])
+        cache.set(PAUSE_KEY, True, PAUSE_SECONDS)  # do not make every customer wait for a service that said no
+        return None
+
+
+def _postgres_vector_scores(vector, filters):
+    model = embeddings.model_id()
+    vector = vector.result()
+    if vector is None:
         return {}
     has_vectors = cache.get(f"vectors:exist:{model}")
     if has_vectors is None:
@@ -217,10 +234,9 @@ def _postgres_vector_scores(query, filters):
     if not has_vectors:
         return {}
     try:
-        return vectors.nearest(embeddings.embed_query(query), model, **filters)
+        return vectors.nearest(vector, model, **filters)
     except Exception as error:
-        logger.warning("Vector search failed, using keywords only for a while: %s", str(error)[:200])
-        cache.set(PAUSE_KEY, True, PAUSE_SECONDS)  # do not make every customer wait for a service that said no
+        logger.warning("Vector search failed, using keywords only: %s", str(error)[:200])
         return {}
 
 

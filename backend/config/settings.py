@@ -89,6 +89,7 @@ SITE_ID = int(env("SITE_ID", "1"))
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "django.middleware.gzip.GZipMiddleware",  # smaller answers on 2G/3G; Django pads it against BREACH
     "django.middleware.csp.ContentSecurityPolicyMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
@@ -241,7 +242,7 @@ TWILIO_PHONE_NUMBER = env("TWILIO_PHONE_NUMBER", "")
 LLM_AGENT_MODEL = env("LLM_AGENT_MODEL")
 LLM_ROUTER_MODEL = env("LLM_ROUTER_MODEL")
 LLM_KEYS = find_keys(ENV, LLM_AGENT_MODEL)
-LLM_TIMEOUT = int(env("LLM_TIMEOUT", "30"))
+LLM_TIMEOUT = int(env("LLM_TIMEOUT", "20"))  # a slow provider is skipped sooner; healthy ones answer in 1-5 s
 # Needs a Gemini key. Without one, retrieval uses keywords only.
 EMBEDDING_MODEL = env("EMBEDDING_MODEL", "gemini-embedding-2")
 EMBEDDING_DIMENSIONS = int(env("EMBEDDING_DIMENSIONS", "768"))
